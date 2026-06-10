@@ -1,2 +1,0 @@
-Hello Blockchain!
-C'est un fichier d'exemple pour tester le calculateur de hash SHA-256.
